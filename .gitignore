@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local runtime state, drive scan caches, settings, API keys & uploads (NEVER COMMIT)
+.disklens-cache/
+.env
+.env.*
+
+# Logs & OS clutter
+*.log
+npm-debug.log*
+Thumbs.db
+desktop.ini
+.DS_Store
